@@ -1,6 +1,6 @@
 # Section visual guide
 
-The 96 section types grouped by the visual effect they produce, generated on 2026-09-10 from the same catalog as `section-guide.md`. Use it to pick a section for the experience you want; use the catalog for what each one contains.
+The 98 section types grouped by the visual effect they produce, generated on 2026-11-15 from the same catalog as `section-guide.md`. Use it to pick a section for the experience you want; use the catalog for what each one contains.
 
 ## Immersive and full-bleed (7)
 
@@ -37,10 +37,10 @@ The 96 section types grouped by the visual effect they produce, generated on 202
 | `StickyFeaturesCard` | Stacking card deck where each card sticks and gets covered by the next as you scroll. |
 | `StickyFeaturesCardInset` | Stacking card deck with edge-to-edge inset media where each card sticks and gets covered by the next. |
 | `TabbedBenchmark` | Tabbed horizontal bar chart for benchmark comparisons with animated progress bars. |
-| `TabbedFeaturePanel` | Chip tabs switching one feature panel: eyebrow and title top left, description anchored to the bottom, media beside them in a shared card. |
+| `TabbedFeaturePanel` | Chip tabs that advance on their own, switching one feature panel: title top left, description anchored to the bottom, media beside them in a shared card. |
 | `TabbedShowcase` | Tabbed feature showcase with animated media transitions and responsive tab bar. |
 
-## Cards (22)
+## Cards (21)
 
 | Type | Effect |
 |---|---|
@@ -57,7 +57,6 @@ The 96 section types grouped by the visual effect they produce, generated on 202
 | `FormInCard` | Form section with input fields placed inside a distinct card alongside supporting text. |
 | `HeaderOnCard` | Floating card header: the nav sits in a rounded card over the hero and the card itself morphs open to hold the mega menu. |
 | `HeroCard` | Hero section with an overlay card highlighting a key message or call-to-action. |
-| `ItineraryCards` | Cards displaying flight itinerary information with pricing and route details. |
 | `LogosInCard` | Logo or image grid inside one bordered container card, cells divided by hairlines, each optionally linking out. |
 | `MediaBentoCards` | Asymmetric bento-style layout of media cards that becomes a carousel on mobile. |
 | `MediaCards` | Grid of cards featuring images or videos each with a brief description. |
@@ -79,7 +78,7 @@ The 96 section types grouped by the visual effect they produce, generated on 202
 | `TestimonialGrid` | Masonry grid layout of testimonial cards with responsive column configuration. |
 | `TextGrid` | Grid of text blocks for presenting information or content in a clear layout. |
 
-## Comparison and numbers (4)
+## Comparison and numbers (5)
 
 | Type | Effect |
 |---|---|
@@ -87,6 +86,7 @@ The 96 section types grouped by the visual effect they produce, generated on 202
 | `CompareTable` | Editorial comparison table with written-out cells: a criterion column plus two or three option columns, winner marks allowed on either side, stacked criterion cards on mobile. |
 | `HeroWithStats` | Hero pairing a content block and stat row with a single image beside it. |
 | `JustStats` | Section focusing on key statistics or metrics with prominent numeric displays. |
+| `StatsWithMediaInset` | Split stats section where one image or video fills its side of the section edge to edge and full height while the title block and the rolling figures stay inside the container. |
 
 ## Reading layouts (9)
 
@@ -132,16 +132,18 @@ The 96 section types grouped by the visual effect they produce, generated on 202
 | `SimpleFooter` | Minimalist website footer with basic links, social icons, and copyright info. |
 | `SimpleHeader` | Minimalistic site header featuring only the essential logo and navigation links. |
 
-## Everything else (11)
+## Everything else (13)
 
 | Type | Effect |
 |---|---|
 | `Faqs` | Standard FAQ section presenting common questions and answers in a list format. |
 | `FaqsWithMedia` | FAQ section that pairs each question and answer with an image or video for context. |
+| `FaqsWithMediaInset` | Split FAQ section where one image or video fills its side of the section edge to edge and full height while the title block and the accordion stay inside the container. |
 | `FeaturesInlineIcons` | Feature grid where each icon sits inline with its title on the same line. |
 | `FeaturesOffset` | Feature section with an offset layout that alternates text and visuals. |
 | `FeaturesWithImage` | Feature section combining a main image with icon-highlighted key points. |
 | `FeaturesWithMediaInset` | Split feature section where one image or video fills its side of the section edge to edge and full height while the title block and icon rows stay inside the container. |
+| `FormWithMediaInset` | Split form section where one image or video fills its side of the section edge to edge and full height while the title block and the form stay inside the container. |
 | `IconFeatures` | Feature section highlighting key points with representative icons for each item. |
 | `PqPricing` | Pricing cards with monthly/annual toggle, animated price transitions, and configurable tiers. |
 | `PqPricingTable` | Feature comparison table with a sticky tier header, featured-column band, and quiet check/cross marks; collapses to a plan switcher on mobile. |

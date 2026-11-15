@@ -1,7 +1,7 @@
 {
-	"generatedAt": "2026-09-10",
+	"generatedAt": "2026-11-15",
 	"source": "list_section_types",
-	"count": 96,
+	"count": 98,
 	"sections": [
 		{
 			"type": "ArticleWithSidebar",
@@ -58,6 +58,8 @@
 				"ctas"
 			],
 			"configFields": [
+				"section",
+				"textsBox",
 				"section",
 				"textsBox",
 				"card"
@@ -428,7 +430,13 @@
 				"itemTextsBox",
 				"itemIconBox",
 				"mediaBox",
+				"section",
+				"textsBox",
+				"grid",
+				"itemsBox",
+				"itemTextsBox",
 				"itemMediaBox",
+				"grid",
 				"items"
 			]
 		},
@@ -552,6 +560,37 @@
 			]
 		},
 		{
+			"type": "FaqsWithMediaInset",
+			"title": "FAQs with Media Inset",
+			"group": "faqs",
+			"summary": "Split FAQ section where one image or video fills its side of the section edge to edge and full height while the title block and the accordion stay inside the container.",
+			"uses": [
+				"FAQ sections that need a stronger visual than an inset image",
+				"Product or pricing questions beside a screenshot or photo",
+				"Support pages pairing common questions with an atmospheric image"
+			],
+			"contentFields": [
+				"subtitle",
+				"title",
+				"desc",
+				"ctas",
+				"media",
+				"items",
+				"itemSubtitle",
+				"itemTitle",
+				"itemDesc",
+				"itemCtas"
+			],
+			"configFields": [
+				"mediaBox",
+				"section",
+				"textsBox",
+				"grid",
+				"itemsBox",
+				"itemTextsBox"
+			]
+		},
+		{
 			"type": "FeaturesCarousel",
 			"title": "Features Carousel",
 			"group": "features",
@@ -580,6 +619,8 @@
 				"grid",
 				"section",
 				"textsBox",
+				"grid",
+				"itemsBox",
 				"itemTextsBox",
 				"itemIconBox",
 				"itemMediaBox",
@@ -1035,6 +1076,31 @@
 				"itemsBox",
 				"itemTextsBox",
 				"itemIconBox"
+			]
+		},
+		{
+			"type": "FormWithMediaInset",
+			"title": "Form with Media Inset",
+			"group": "form",
+			"summary": "Split form section where one image or video fills its side of the section edge to edge and full height while the title block and the form stay inside the container.",
+			"uses": [
+				"Contact or demo request forms beside a product photo",
+				"Newsletter or signup forms with one edge-to-edge image",
+				"Lead capture sections that need a stronger visual than an inset image"
+			],
+			"contentFields": [
+				"subtitle",
+				"title",
+				"desc",
+				"ctas",
+				"media",
+				"form"
+			],
+			"configFields": [
+				"mediaBox",
+				"section",
+				"textsBox",
+				"formBox"
 			]
 		},
 		{
@@ -1604,39 +1670,6 @@
 			]
 		},
 		{
-			"type": "ItineraryCards",
-			"title": "Itinerary Cards",
-			"group": "features",
-			"summary": "Cards displaying flight itinerary information with pricing and route details.",
-			"uses": [
-				"Displaying flight booking options",
-				"Showing travel itinerary details",
-				"Presenting pricing comparisons for flights"
-			],
-			"contentFields": [
-				"subtitle",
-				"title",
-				"desc",
-				"ctas",
-				"items",
-				"itemSubtitle",
-				"itemTitle",
-				"itemDesc",
-				"itemCtas",
-				"itemIcons"
-			],
-			"configFields": [
-				"section",
-				"textsBox",
-				"grid",
-				"itemsBox",
-				"itemTextsBox",
-				"itemIconBox",
-				"itemCard",
-				"itemCardLink"
-			]
-		},
-		{
 			"type": "JustStats",
 			"title": "Just Stats",
 			"group": "stats",
@@ -2086,12 +2119,14 @@
 				"itemMedia"
 			],
 			"configFields": [
+				"mediaBox",
 				"section",
 				"textsBox",
 				"grid",
 				"itemsBox",
 				"itemTextsBox",
-				"itemMediaBox"
+				"itemMediaBox",
+				"itemCard"
 			]
 		},
 		{
@@ -2506,6 +2541,36 @@
 			]
 		},
 		{
+			"type": "StatsWithMediaInset",
+			"title": "Stats with Media Inset",
+			"group": "stats",
+			"summary": "Split stats section where one image or video fills its side of the section edge to edge and full height while the title block and the rolling figures stay inside the container.",
+			"uses": [
+				"Headline numbers beside a product photo or team image",
+				"Results sections pairing outcomes with an atmospheric visual",
+				"Company facts with one edge-to-edge image"
+			],
+			"contentFields": [
+				"subtitle",
+				"title",
+				"desc",
+				"ctas",
+				"media",
+				"items",
+				"itemSubtitle",
+				"itemTitle",
+				"itemDesc"
+			],
+			"configFields": [
+				"mediaBox",
+				"section",
+				"textsBox",
+				"grid",
+				"itemsBox",
+				"itemTextsBox"
+			]
+		},
+		{
 			"type": "StickyFeatures",
 			"title": "Sticky Features",
 			"group": "features",
@@ -2727,7 +2792,8 @@
 				"itemIconBox",
 				"itemMediaBox",
 				"itemCard",
-				"itemCardLink"
+				"itemCardLink",
+				"grid"
 			]
 		},
 		{
@@ -2828,7 +2894,7 @@
 			"type": "TabbedFeaturePanel",
 			"title": "Tabbed Feature Panel",
 			"group": "features",
-			"summary": "Chip tabs switching one feature panel: eyebrow and title top left, description anchored to the bottom, media beside them in a shared card.",
+			"summary": "Chip tabs that advance on their own, switching one feature panel: title top left, description anchored to the bottom, media beside them in a shared card.",
 			"uses": [
 				"Interactive product feature tabs with one large showcase panel",
 				"Use-case walkthroughs where each tab swaps title, copy, and media",
@@ -2884,6 +2950,8 @@
 				"grid",
 				"section",
 				"textsBox",
+				"grid",
+				"itemsBox",
 				"itemTextsBox",
 				"itemIconBox",
 				"itemMediaBox",

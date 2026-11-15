@@ -1,6 +1,6 @@
 # Section catalog
 
-96 section types, generated on 2026-09-10 from the live `list_section_types` tool. Regenerate with `node scripts/generate-section-guide.mjs` after refreshing `section-catalog.json`. Call `get_section_defaults` with a type name to get its exact content and layout structure before inserting it.
+98 section types, generated on 2026-11-15 from the live `list_section_types` tool. Regenerate with `node scripts/generate-section-guide.mjs` after refreshing `section-catalog.json`. Call `get_section_defaults` with a type name to get its exact content and layout structure before inserting it.
 
 The **type** is what goes on `uislices[0].type`. **Content fields** are the `ctx` keys the section renders; fields starting with `item` live inside each entry of `ctx.items`.
 
@@ -24,7 +24,7 @@ The **type** is what goes on `uislices[0].type`. **Content fields** are the `ctx
 | `HeroWithStats` | Hero pairing a content block and stat row with a single image beside it. | Landing pages that lead with numbers as social proof; Product or service intros backed by key metrics | subtitle, title, desc, ctas, media, items, itemSubtitle, itemTitle, itemDesc |
 | `SimpleHero` | Hero section introducing main content with a clear, focused message. | Landing page or homepage introduction; Focusing user attention on a primary message | subtitle, title, desc, ctas |
 
-## Features (17)
+## Features (16)
 
 | Type | What it is | Use it for | Content fields |
 |---|---|---|---|
@@ -38,12 +38,11 @@ The **type** is what goes on `uislices[0].type`. **Content fields** are the `ctx
 | `FeaturesWithImage` | Feature section combining a main image with icon-highlighted key points. | Introducing product features with a large image and icons; Combining an illustrative image with a feature list | subtitle, title, desc, ctas, media, items, itemSubtitle, itemTitle, itemDesc, itemCtas, itemIcons, itemMedia |
 | `FeaturesWithMediaInset` | Split feature section where one image or video fills its side of the section edge to edge and full height while the title block and icon rows stay inside the container. | Pairing a list of benefits with one full-bleed photo; Problem and solution sections with an atmospheric image | subtitle, title, desc, ctas, media, items, itemSubtitle, itemTitle, itemDesc, itemCtas, itemIcons |
 | `IconFeatures` | Feature section highlighting key points with representative icons for each item. | Listing product features with icons; Summarizing services using icon illustrations | subtitle, title, desc, ctas, items, itemSubtitle, itemTitle, itemDesc, itemCtas, itemIcons |
-| `ItineraryCards` | Cards displaying flight itinerary information with pricing and route details. | Displaying flight booking options; Showing travel itinerary details | subtitle, title, desc, ctas, items, itemSubtitle, itemTitle, itemDesc, itemCtas, itemIcons |
 | `MediaInCard` | Showcase grid inside one bordered container card: large media floating above a bottom-pinned title and description in each hairline-divided cell. | Illustration-led feature showcases in a single divided container; Product capability grids where each visual links to a detail page | subtitle, title, desc, ctas, items, itemSubtitle, itemTitle, itemDesc, itemCtas, itemMedia |
 | `StickyFeatures` | Split layout with scrolling text and sticky cross-fading media for feature showcases. | Product feature walkthroughs with fixed media; Split-screen storytelling with cross-fading images | subtitle, title, desc, ctas, items, itemSubtitle, itemTitle, itemDesc, itemCtas, itemMedia |
 | `StickyFeaturesCard` | Stacking card deck where each card sticks and gets covered by the next as you scroll. | Product feature showcases with stacking card animations; Scroll-driven feature reveals with card layering | subtitle, title, desc, ctas, items, itemSubtitle, itemTitle, itemDesc, itemCtas, itemMedia |
 | `StickyFeaturesCardInset` | Stacking card deck with edge-to-edge inset media where each card sticks and gets covered by the next. | Product feature showcases with stacking inset-media cards; Scroll-driven feature reveals with edge-to-edge imagery | subtitle, title, desc, ctas, items, itemSubtitle, itemTitle, itemDesc, itemCtas, itemMedia |
-| `TabbedFeaturePanel` | Chip tabs switching one feature panel: eyebrow and title top left, description anchored to the bottom, media beside them in a shared card. | Interactive product feature tabs with one large showcase panel; Use-case walkthroughs where each tab swaps title, copy, and media | subtitle, title, desc, ctas, items, itemSubtitle, itemTitle, itemDesc, itemCtas, itemMedia |
+| `TabbedFeaturePanel` | Chip tabs that advance on their own, switching one feature panel: title top left, description anchored to the bottom, media beside them in a shared card. | Interactive product feature tabs with one large showcase panel; Use-case walkthroughs where each tab swaps title, copy, and media | subtitle, title, desc, ctas, items, itemSubtitle, itemTitle, itemDesc, itemCtas, itemMedia |
 | `TabbedShowcase` | Tabbed feature showcase with animated media transitions and responsive tab bar. | Showcasing multiple product features with visual demos; Tabbed interface for capability walkthroughs | subtitle, title, desc, ctas, items, itemSubtitle, itemTitle, itemDesc, itemCtas, itemIcons, itemMedia |
 
 ## Content and media (26)
@@ -77,7 +76,7 @@ The **type** is what goes on `uislices[0].type`. **Content fields** are the `ctx
 | `SimpleMediaGrid` | Simple grid layout to display images or videos in an organized manner. | Photo gallery sections on a webpage; Simple video gallery without descriptions | subtitle, title, desc, ctas, items, itemSubtitle, itemTitle, itemDesc, itemCtas, itemMedia |
 | `TextGrid` | Grid of text blocks for presenting information or content in a clear layout. | Listing multiple text items (features, FAQs) in columns; Displaying content like services without images | subtitle, title, desc, ctas, items, itemSubtitle, itemTitle, itemDesc, itemCtas |
 
-## Stats and comparisons (5)
+## Stats and comparisons (6)
 
 | Type | What it is | Use it for | Content fields |
 |---|---|---|---|
@@ -85,6 +84,7 @@ The **type** is what goes on `uislices[0].type`. **Content fields** are the `ctx
 | `JustStats` | Section focusing on key statistics or metrics with prominent numeric displays. | Showcasing key stats at a glance (user count, sales, etc.); Quickly presenting metrics with big numbers | subtitle, title, desc, ctas, items, itemSubtitle, itemTitle, itemDesc, itemCtas |
 | `RollingStats` | Stats section where every digit rolls odometer-style to its value as it scrolls into view. | Key metrics that land with motion (users, revenue, uptime); Credibility numbers that draw the eye as visitors scroll | subtitle, title, desc, ctas, items, itemSubtitle, itemTitle, itemDesc, itemCtas |
 | `StatsOnCard` | Statistics section with each key metric displayed on its own card. | Emphasizing several metrics individually; Presenting stats in a card-based layout | subtitle, title, desc, ctas, items, itemSubtitle, itemTitle, itemDesc, itemCtas |
+| `StatsWithMediaInset` | Split stats section where one image or video fills its side of the section edge to edge and full height while the title block and the rolling figures stay inside the container. | Headline numbers beside a product photo or team image; Results sections pairing outcomes with an atmospheric visual | subtitle, title, desc, ctas, media, items, itemSubtitle, itemTitle, itemDesc |
 | `TabbedBenchmark` | Tabbed horizontal bar chart for benchmark comparisons with animated progress bars. | Displaying benchmark comparisons across categories; Showcasing product performance metrics | subtitle, title, desc, ctas, items, itemSubtitle, itemTitle, itemDesc, itemCtas, itemIcons |
 
 ## Testimonials and social proof (7)
@@ -108,7 +108,7 @@ The **type** is what goes on `uislices[0].type`. **Content fields** are the `ctx
 | `MovingLogos` | Animated logo showcase section with continuously moving or rotating logos. | Presenting a rotating display of partner logos; Showcasing client or sponsor logos dynamically | subtitle, title, desc, ctas, items, itemSubtitle, itemTitle, itemDesc, itemCtas, itemMedia |
 | `MovingTexts` | Infinite text marquee: brand or team names scroll continuously with soft fades at the container edges. | Where-we-come-from strips of past employers or investors; Client or integration names without logo assets | subtitle, title, desc, ctas, items, itemTitle, itemCtas |
 
-## FAQs (4)
+## FAQs (5)
 
 | Type | What it is | Use it for | Content fields |
 |---|---|---|---|
@@ -116,14 +116,16 @@ The **type** is what goes on `uislices[0].type`. **Content fields** are the `ctx
 | `FaqsInGrid` | FAQ section arranged in a grid layout for listing questions and answers. | FAQ pages with multiple questions side by side; Addressing common queries in a two-column layout | subtitle, title, desc, ctas, items, itemSubtitle, itemTitle, itemDesc, itemCtas |
 | `FaqsOnCard` | FAQ section where each question and answer is presented on an individual card. | FAQ sections requiring emphasis on each Q&A; Separating each question and answer into cards | subtitle, title, desc, ctas, items, itemSubtitle, itemTitle, itemDesc, itemCtas |
 | `FaqsWithMedia` | FAQ section that pairs each question and answer with an image or video for context. | Answering questions with diagrams or screenshots; FAQs where visuals aid understanding | subtitle, title, desc, ctas, media, items, itemSubtitle, itemTitle, itemDesc, itemCtas |
+| `FaqsWithMediaInset` | Split FAQ section where one image or video fills its side of the section edge to edge and full height while the title block and the accordion stay inside the container. | FAQ sections that need a stronger visual than an inset image; Product or pricing questions beside a screenshot or photo | subtitle, title, desc, ctas, media, items, itemSubtitle, itemTitle, itemDesc, itemCtas |
 
-## Forms and pricing (6)
+## Forms and pricing (7)
 
 | Type | What it is | Use it for | Content fields |
 |---|---|---|---|
 | `FormCardWithIcons` | Form inside a distinct card, with icon-led supporting points beside it. | Contact or demo forms with icon-led selling points beside them; Emphasizing form inputs with a card layout | subtitle, title, desc, ctas, form, items, itemSubtitle, itemTitle, itemDesc, itemCtas, itemIcons, form |
 | `FormInCard` | Form section with input fields placed inside a distinct card alongside supporting text. | Embedding a sign-up or contact form within a content section; Emphasizing form inputs with a card layout | subtitle, title, desc, ctas, form, items, itemSubtitle, itemTitle, itemDesc, itemCtas, itemMedia, form |
 | `FormWithIcons` | Plain form with the section heading on top and icon-led points beside the fields, no card. | Lightweight contact or signup forms without card chrome; Icon bullets reassuring visitors right beside the fields | subtitle, title, desc, ctas, form, items, itemSubtitle, itemTitle, itemDesc, itemCtas, itemIcons, form |
+| `FormWithMediaInset` | Split form section where one image or video fills its side of the section edge to edge and full height while the title block and the form stay inside the container. | Contact or demo request forms beside a product photo; Newsletter or signup forms with one edge-to-edge image | subtitle, title, desc, ctas, media, form |
 | `PqPricing` | Pricing cards with monthly/annual toggle, animated price transitions, and configurable tiers. | Display pricing tiers with animated billing toggle.; Highlight a recommended tier with solid CTA variant. | subtitle, title, desc, ctas, items, itemSubtitle, itemTitle, itemDesc, itemCtas |
 | `PqPricingTable` | Feature comparison table with a sticky tier header, featured-column band, and quiet check/cross marks; collapses to a plan switcher on mobile. | Compare features across pricing tiers in a structured table.; Highlight a popular tier column using CTA variant. | subtitle, title, desc, ctas, items, itemSubtitle, itemTitle, itemDesc, itemCtas |
 | `SimpleForm` | Basic form section for capturing user input with minimal distractions. | Contact us forms on a page; Newsletter signup or simple input forms | subtitle, title, desc, ctas, form |
@@ -169,7 +171,7 @@ The **type** is what goes on `uislices[0].type`. **Content fields** are the `ctx
 
 **Portfolio or case study:** `HeroWithMedia`, `MediaBentoCards` or `BentoGallery`, `StatsOnCard` or `RollingStats`, `TestimonialGrid`, `Banner`.
 
-**Events and schedules:** `CalendarView`, `ItineraryCards`.
+**Events and schedules:** `CalendarView`.
 
 ## Combination patterns
 

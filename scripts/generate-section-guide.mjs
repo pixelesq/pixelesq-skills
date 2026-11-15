@@ -55,7 +55,7 @@ out += `## Choosing by page position
 
 **Portfolio or case study:** \`HeroWithMedia\`, \`MediaBentoCards\` or \`BentoGallery\`, \`StatsOnCard\` or \`RollingStats\`, \`TestimonialGrid\`, \`Banner\`.
 
-**Events and schedules:** \`CalendarView\`, \`ItineraryCards\`.
+**Events and schedules:** \`CalendarView\`.
 
 ## Combination patterns
 
