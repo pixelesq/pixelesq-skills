@@ -42,7 +42,7 @@ Section names below are live types from `section-guide.md`. Collection field typ
 
 ## Events and programs
 
-`CalendarView` for schedules bound to an Events collection (date fields), `ItineraryCards` for multi-day agendas, `HeroWithStats` for attendance numbers, `FormInCard` for registration.
+`CalendarView` for schedules bound to an Events collection (date fields), `HeroWithStats` for attendance numbers, `FormInCard` for registration.
 
 ## E-commerce storefront (showcase)
 

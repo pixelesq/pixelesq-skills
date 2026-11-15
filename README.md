@@ -72,7 +72,7 @@ Scopes are granted at sign-in and stamped into the token: `projects:read`, `cont
 | Skill | Use it for | References |
 |---|---|---|
 | [getting-started](skills/getting-started/SKILL.md) | Connecting a client, the complete tool map, scopes, the safety rules | |
-| [website-management](skills/website-management/SKILL.md) | Pages, sections, partials, collections, entries, images, forms, domains | section guide (96 section types), site recipes, section catalog JSON |
+| [website-management](skills/website-management/SKILL.md) | Pages, sections, partials, collections, entries, images, forms, domains | section guide (every section type), site recipes, section catalog JSON |
 | [content-creation](skills/content-creation/SKILL.md) | Blog posts, landing pages, entries and section copy in the brand voice | quality rubric |
 | [design-theming](skills/design-theming/SKILL.md) | Theme colors, fonts, spacing, radius, appearance, section choice by look | font pairings, section visual guide |
 | [seo-optimization](skills/seo-optimization/SKILL.md) | Search Console, metadata, structured data, indexing, redirects | JSON-LD recipes, social meta specs |
