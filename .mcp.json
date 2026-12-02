@@ -2,7 +2,7 @@
 	"mcpServers": {
 		"pixelesq": {
 			"type": "http",
-			"url": "https://mcp.pixelesq.app/mcp"
+			"url": "https://mcp.pixelesq.com/mcp"
 		}
 	}
 }

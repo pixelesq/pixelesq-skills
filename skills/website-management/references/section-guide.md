@@ -1,6 +1,6 @@
 # Section catalog
 
-98 section types, generated on 2026-11-15 from the live `list_section_types` tool. Regenerate with `node scripts/generate-section-guide.mjs` after refreshing `section-catalog.json`. Call `get_section_defaults` with a type name to get its exact content and layout structure before inserting it.
+98 section types, generated on 2026-11-15 from the live `list_section_types` tool. Regenerate with `node scripts/generate-section-guide.mjs` in pixelesq-mcp after refreshing `section-catalog.json`. Call `get_section_defaults` with a type name to get its exact content and layout structure before inserting it.
 
 The **type** is what goes on `uislices[0].type`. **Content fields** are the `ctx` keys the section renders; fields starting with `item` live inside each entry of `ctx.items`.
 

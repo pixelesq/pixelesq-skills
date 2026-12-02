@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.3.0 (2026-12-02)
+
+- The connector address is `https://mcp.pixelesq.com/mcp`; `https://mcp.pixelesq.app/mcp` keeps working for existing connections.
+- The plugin holds only skills, agents, manifests and docs: the section guide and ChatGPT bundle scripts moved to pixelesq-mcp, and `AGENTS.md` is now `CONTRIBUTING.md`.
+
 ## 1.2.0 (2026-10-22)
 
 - 70 tools documented (was 65): `get_form`, `create_form` and `update_form_schema` build and edit forms, including quiz scoring, the email gate and calculator results (an amount headline, live figures and a per-visitor breakdown); `get_profile` reads the signed-in account; `update_asset` changes an asset's description and tags.

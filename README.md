@@ -8,7 +8,7 @@ This repository is three things at once:
 
 - **Seven skills** in the [Agent Skills](https://agentskills.io) format, loaded by Claude Code, Cursor, Codex, Copilot, Gemini CLI, Goose and other compatible agents.
 - **Four specialist agents** for Claude Code (and any platform that reads `agents/*.md`).
-- **The Pixelesq MCP connector**, declared in `.mcp.json`: `https://mcp.pixelesq.app/mcp`, 70 tools, OAuth sign-in with your Pixelesq account.
+- **The Pixelesq MCP connector**, declared in `.mcp.json`: `https://mcp.pixelesq.com/mcp`, 70 tools, OAuth sign-in with your Pixelesq account.
 
 ## Install
 
@@ -24,34 +24,34 @@ Then run `/mcp` and sign in to Pixelesq. The skills load on demand, the agents a
 ### Claude Code (connector only)
 
 ```
-claude mcp add --transport http pixelesq https://mcp.pixelesq.app/mcp
+claude mcp add --transport http pixelesq https://mcp.pixelesq.com/mcp
 ```
 
 ### Claude.ai and Claude Desktop
 
-Settings, Connectors, Add custom connector, paste `https://mcp.pixelesq.app/mcp`, sign in.
+Settings, Connectors, Add custom connector, paste `https://mcp.pixelesq.com/mcp`, sign in.
 
 ### ChatGPT
 
-Open Pixelesq in the ChatGPT plugin directory and connect; that listing uses `https://pixelesq-mcp.pixelesq.workers.dev/mcp`, the same server on its older address. To add the server by hand: Settings, turn on Developer mode (under Apps or Security and login), then Plugins, +, Add custom MCP server, paste `https://mcp.pixelesq.app/mcp`, set authentication to OAuth and install it. A connection made on one address does not carry over to the other.
+Open Pixelesq in the ChatGPT plugin directory and connect; that listing uses `https://pixelesq-mcp.pixelesq.workers.dev/mcp`, the same server on its older address. To add the server by hand: Settings, turn on Developer mode (under Apps or Security and login), then Plugins, +, Add custom MCP server, paste `https://mcp.pixelesq.com/mcp`, set authentication to OAuth and install it. A connection made on one address does not carry over to the other.
 
 ### Cursor
 
 Add the server to `mcp.json`:
 
 ```json
-{ "mcpServers": { "pixelesq": { "url": "https://mcp.pixelesq.app/mcp" } } }
+{ "mcpServers": { "pixelesq": { "url": "https://mcp.pixelesq.com/mcp" } } }
 ```
 
 ### VS Code
 
 ```json
-{ "servers": { "pixelesq": { "type": "http", "url": "https://mcp.pixelesq.app/mcp" } } }
+{ "servers": { "pixelesq": { "type": "http", "url": "https://mcp.pixelesq.com/mcp" } } }
 ```
 
 ### Other platforms
 
-Clone the repository, point the agent's skills directory at `skills/`, and configure the MCP server URL `https://mcp.pixelesq.app/mcp`. Clients register dynamically or present a client ID metadata document; both are accepted.
+Clone the repository, point the agent's skills directory at `skills/`, and configure the MCP server URL `https://mcp.pixelesq.com/mcp`. Clients register dynamically or present a client ID metadata document; both are accepted.
 
 ## Sign-in and scopes
 
@@ -115,11 +115,10 @@ pixelesq-skills/
 ├── .cursor-plugin/plugin.json Cursor plugin manifest
 ├── .mcp.json                  the connector for Claude Code (http transport)
 ├── mcp.json                   the same connector in Cursor's format
-├── AGENTS.md                  context for agents that read AGENTS.md
+├── CONTRIBUTING.md            how the repository is laid out and kept current
 ├── CHANGELOG.md
 ├── agents/                    four specialist agents
 ├── assets/logo.svg
-├── scripts/generate-section-guide.mjs
 └── skills/
     ├── getting-started/
     ├── website-management/    references: section-catalog.json, section-guide.md, site-recipes.md
@@ -132,10 +131,10 @@ pixelesq-skills/
 
 ## Keeping it current
 
-- The section guides are generated. Refresh `skills/website-management/references/section-catalog.json` from the connector's `list_section_types` (all groups, full detail), then run `node scripts/generate-section-guide.mjs`.
+- The section guides are generated. Refresh `skills/website-management/references/section-catalog.json` from the connector's `list_section_types` (all groups, full detail), then run `node scripts/generate-section-guide.mjs` in pixelesq-mcp, which reads and writes this repository at `../pixelesq-skills`.
 - The tool map mirrors the connector's README, which is generated from the tool registry.
 - Validate before publishing: `claude plugin validate .`
-- The ChatGPT plugin is updated with a ZIP on the OpenAI Plugins page (Upload plugin to make changes): run `npm run submission:chatgpt` in pixelesq-mcp, then `node scripts/build-openai-bundle.mjs` here writes `dist/pixelesq-chatgpt-<version>.zip` (the plugin manifest, `mcp.json`, the skills, the icon and the listing screenshots).
+- The ChatGPT plugin is updated with a ZIP on the OpenAI Plugins page (Upload plugin to make changes): run `npm run submission:chatgpt` in pixelesq-mcp, then `node scripts/build-openai-bundle.mjs` there writes `dist/pixelesq-chatgpt-<version>.zip` from this repository's skills (the plugin manifest, `mcp.json`, the skills, the icon and the listing screenshots).
 
 ## Links
 

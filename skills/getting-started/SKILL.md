@@ -13,13 +13,13 @@ Pixelesq is an AI-native website builder. The Pixelesq MCP server lets an assist
 
 ## Connect
 
-Server URL: `https://mcp.pixelesq.app/mcp` (streamable HTTP, OAuth 2.1 with PKCE). Sign in with Google or with a Pixelesq email and the code it sends. A Pixelesq account with at least one project is required; sign up at https://app.pixelesq.ai.
+Server URL: `https://mcp.pixelesq.com/mcp` (streamable HTTP, OAuth 2.1 with PKCE). Sign in with Google or with a Pixelesq email and the code it sends. A Pixelesq account with at least one project is required; sign up at https://app.pixelesq.ai.
 
 - **Claude.ai and Claude Desktop:** Settings, Connectors, Add custom connector, paste the URL.
-- **Claude Code:** `claude mcp add --transport http pixelesq https://mcp.pixelesq.app/mcp`, then `/mcp` to sign in. The Pixelesq Claude Code plugin's `.mcp.json` does the same.
+- **Claude Code:** `claude mcp add --transport http pixelesq https://mcp.pixelesq.com/mcp`, then `/mcp` to sign in. The Pixelesq Claude Code plugin's `.mcp.json` does the same.
 - **ChatGPT:** open Pixelesq in the ChatGPT plugin directory and connect. That listing connects through `https://pixelesq-mcp.pixelesq.workers.dev/mcp`, the same server on its older address; a connection made on one address does not carry over to the other. To add the server by hand, turn on developer mode (Settings, then Apps or Security and login), then under Plugins add a custom MCP server with the URL above and OAuth.
-- **Cursor:** `{ "mcpServers": { "pixelesq": { "url": "https://mcp.pixelesq.app/mcp" } } }` in `mcp.json`.
-- **VS Code:** `{ "servers": { "pixelesq": { "type": "http", "url": "https://mcp.pixelesq.app/mcp" } } }` in `.vscode/mcp.json`.
+- **Cursor:** `{ "mcpServers": { "pixelesq": { "url": "https://mcp.pixelesq.com/mcp" } } }` in `mcp.json`.
+- **VS Code:** `{ "servers": { "pixelesq": { "type": "http", "url": "https://mcp.pixelesq.com/mcp" } } }` in `.vscode/mcp.json`.
 - **Any other MCP client:** the URL above; clients register dynamically or present a client ID metadata document.
 
 ## Scopes
